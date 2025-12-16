@@ -1,0 +1,1 @@
+Drupal.behaviors.footer={attach(e){if(e===document){const t=e.querySelectorAll(".footer .menu-item--expanded");t&&t.forEach((e=>{const t=e.querySelector("span:first-child"),c=e.querySelector(".menu");t&&c&&t.addEventListener("click",(()=>{e.classList.toggle("menu-item--active"),c.classList.toggle("menu--active")}))}))}}};
